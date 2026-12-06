@@ -1,8 +1,8 @@
+
 pipeline {
     agent any
 
     options {
-        timestamps()
         skipDefaultCheckout(true)
     }
 
@@ -34,3 +34,4 @@ pipeline {
         }
     }
 }
+
